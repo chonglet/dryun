@@ -226,6 +226,10 @@ function updateCategory(wrap) {
     badge.textContent = 'Enter date of birth to determine membership category.';
     badge.classList.remove('ineligible');
     wrap.dataset.category = '';
+} else if (wrap.dataset.id === 'm1' && age < 21) {
+    badge.textContent = 'The primary applicant must be at least 21 years old.';
+    badge.classList.add('ineligible');
+    wrap.dataset.category = '';
   } else if (!cat) {
     badge.textContent = age < 10
       ? 'Members under 10 aren\u2019t enrolled directly \u2014 please contact the office.'
