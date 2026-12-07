@@ -133,9 +133,8 @@ input:focus, select:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgb
 // ---- Membership rules (mirrors current 2026 Founding Member rates) ----
 // Adjust here if pricing/brackets change; the backend re-validates everything server-side.
 const CATEGORIES = [
-  { id: 'adult',  label: 'Adult Founding',       min: 27, max: 200, price: 3000 },
-  { id: 'family', label: 'Family Member 16–26',  min: 16, max: 26,  price: 1500 },
-  { id: 'child',  label: 'Child 10–15',          min: 10, max: 15,  price: 750  },
+  { id: 'adult',  label: 'Adult Founding',      min: 21, max: 200, price: 3000 },
+  { id: 'family', label: 'Family Member 10–20', min: 10, max: 20,  price: 1500 },
 ];
 
 function categoryForAge(age) {
