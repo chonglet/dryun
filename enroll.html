@@ -269,7 +269,7 @@ function renderSummary() {
 
   members.forEach(m => {
     const cat = CATEGORIES.find(c => c.id === m.category);
-    if (!m.name || !m.dob || !cat || (m.isPrimary && !m.email)) allValid = false;
+if (!m.name || !m.dob || !cat || (m.isPrimary && (!m.email || cat.id !== 'adult'))) allValid = false;
     if (cat) {
       total += cat.price;
       const row = document.createElement('div');
